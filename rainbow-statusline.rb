@@ -5,20 +5,20 @@
 class RainbowStatusline < Formula
   desc "Unified status line for AI coding assistants"
   homepage "https://github.com/milczarekIT/rainbow-statusline"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/milczarekIT/rainbow-statusline/releases/download/v0.2.0/rainbow-statusline_darwin_amd64.tar.gz"
-      sha256 "42dcc5db44af26a90692543826859ab64c7b5448bd7731cdca71c979add69e0a"
+      url "https://github.com/milczarekIT/rainbow-statusline/releases/download/v0.3.0/rainbow-statusline_darwin_amd64.tar.gz"
+      sha256 "c166b7af3909adefb94f5711f46fd94a758cdc4980dd92e1cfa4e19fe04ce52a"
 
       define_method(:install) do
         bin.install "rainbow-statusline"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/milczarekIT/rainbow-statusline/releases/download/v0.2.0/rainbow-statusline_darwin_arm64.tar.gz"
-      sha256 "2f92ced010797abfc672a2efe00b57a39a2e1cf0cb42bec8b6db55f80ca1c67b"
+      url "https://github.com/milczarekIT/rainbow-statusline/releases/download/v0.3.0/rainbow-statusline_darwin_arm64.tar.gz"
+      sha256 "368acfeea34a6ad3af25a5345a27b3ea87898c166400c27fc4834164fd92b99e"
 
       define_method(:install) do
         bin.install "rainbow-statusline"
@@ -28,15 +28,15 @@ class RainbowStatusline < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/milczarekIT/rainbow-statusline/releases/download/v0.2.0/rainbow-statusline_linux_amd64.tar.gz"
-      sha256 "9ead0ed8b469a187f7b29955f8ca376958c3114dbdf57a4d197c83677b00515d"
+      url "https://github.com/milczarekIT/rainbow-statusline/releases/download/v0.3.0/rainbow-statusline_linux_amd64.tar.gz"
+      sha256 "0811017fd05610c05a17c21555789a64c8cc8a6d3866aaf6a12764063a1a0d06"
       define_method(:install) do
         bin.install "rainbow-statusline"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/milczarekIT/rainbow-statusline/releases/download/v0.2.0/rainbow-statusline_linux_arm64.tar.gz"
-      sha256 "07b67f7767506257ffc953e732dccd2ffad355498ce87a61462333600f114563"
+      url "https://github.com/milczarekIT/rainbow-statusline/releases/download/v0.3.0/rainbow-statusline_linux_arm64.tar.gz"
+      sha256 "ee23e7bbef908f8f241b2494986bd2120b1de66a4039975b9c3c2a0f38e46119"
       define_method(:install) do
         bin.install "rainbow-statusline"
       end
